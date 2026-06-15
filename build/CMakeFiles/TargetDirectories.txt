@@ -1,0 +1,3 @@
+C:/Users/User/OneDrive/Desktop/web_scraper/build/CMakeFiles/web_scraper.dir
+C:/Users/User/OneDrive/Desktop/web_scraper/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/User/OneDrive/Desktop/web_scraper/build/CMakeFiles/ZERO_CHECK.dir
