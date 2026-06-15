@@ -2,6 +2,8 @@
 
 A simple and efficient C++ application that fetches HTML content from local files or URLs, parses HTML elements, and exports the results to CSV and JSON formats.
 
+Video demo URL: https://youtu.be/XirY_mV1plU
+
 ## Features
 
 - **Local File Support**: Read HTML files from disk
