@@ -167,7 +167,7 @@ Directly compiles `main.cpp` in the active editor. Now includes `/std:c++17` fla
 
 ## License
 
-MIT License (or specify your license here)
+MIT License
 
 ## Author
 
